@@ -1,0 +1,446 @@
+/* ==========================
+   Universal Reset
+   ========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   CSS Variables
+   ========================== */
+:root {
+    --primary-color: #2b3a42;
+    --primary-hover: #1e292f;
+    --accent-color: #e67e22;
+    --text-color: #333333;
+    --light-bg: #f4f4f4;
+    --white: #ffffff;
+    --border-color: #cccccc;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+}
+
+/* ==========================
+   Header Styles (Grid + Flex Nav)
+   ========================== */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+}
+
+header img {
+    max-height: 60px;
+    width: auto;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+header nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+header nav a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+/* ==========================
+   Hero Section Styles (About Page)
+   ========================== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    overflow: hidden;
+}
+
+.hero > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20%;
+    transform: translateY(-50%);
+    color: var(--white);
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 0.8rem 1.5rem;
+    text-align: center;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+.hero article {
+    position: absolute;
+    bottom: 10%;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 1rem 1.5rem;
+    max-width: 700px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.hero article img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    float: right;
+    margin-left: 1rem;
+}
+
+.hero article p {
+    margin: 0;
+    color: var(--text-color);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* ==========================
+   Shared Section Layout
+   ========================== */
+.history,
+.adventure,
+.company-info,
+.contact-layout,
+.employees {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+.history,
+.adventure,
+.company-info,
+.employees {
+    text-align: center;
+}
+
+.history,
+.adventure {
+    padding: 3rem 2rem;
+}
+
+section h2,
+.company-info h1 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+section p {
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* ==========================
+   About Page Sections
+   ========================== */
+.history-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.history-grid img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+}
+
+.adventure-row,
+.employee-row {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.adventure-row {
+    grid-template-columns: repeat(5, 1fr);
+    padding: 1rem 0;
+}
+
+.adventure-row figure,
+.employee-row figure {
+    text-align: center;
+    margin: 0;
+}
+
+.adventure-row img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.adventure-row figcaption,
+.employee-row figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* ==========================
+   Contact Page Sections
+   ========================== */
+.company-info {
+    padding: 2rem 1rem 1.5rem;
+}
+
+.company-info h1 {
+    margin-bottom: 0.5rem;
+}
+
+.company-address,
+.company-contact {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.company-contact {
+    margin-top: 0.35rem;
+}
+
+.company-contact a {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.company-contact a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 1.75rem;
+    padding: 0 1rem 2rem;
+    align-items: start;
+}
+
+.map-container {
+    height: 100%;
+    min-height: 350px;
+}
+
+.map-frame {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    display: block;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+/* Shared Card Surface for Form & Team */
+.contact-form,
+.employees {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.contact-form {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.65rem;
+    align-items: center;
+    margin-bottom: 0.9rem;
+}
+
+.form-group-stacked {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+    gap: 0.4rem;
+}
+
+.purpose-fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 0.9rem;
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    gap: 0.65rem;
+    align-items: start;
+}
+
+.purpose-fieldset legend,
+.form-group label {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.purpose-fieldset legend {
+    padding-top: 0.15rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-color);
+    background-color: var(--white);
+    border: 1px solid #888888;
+    border-radius: 4px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 6rem;
+}
+
+.radio-item,
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.radio-item {
+    margin-bottom: 0.35rem;
+}
+
+.checkbox-item {
+    margin: 0.5rem 0 1.1rem;
+    font-size: 0.92rem;
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--white);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover,
+.submit-btn:focus-visible {
+    background-color: var(--primary-hover);
+}
+
+/* Employee Profiles Section */
+.employees {
+    padding: 2rem 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.employee-row {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.employee-row img {
+    width: 100%;
+    max-width: 180px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+    margin: 0 auto;
+    display: block;
+}
+
+.employee-row figcaption {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* ==========================
+   Footer Styles
+   ========================== */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+footer nav.socialmedia {
+    display: flex;
+    gap: 1rem;
+}
+
+footer nav.socialmedia img {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.2s ease;
+}
+
+footer nav.socialmedia img:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================
+   Responsive Adjustments
+   ========================== */
+@media (max-width: 768px) {
+
+    .contact-layout,
+    .employee-row,
+    .history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group,
+    .purpose-fieldset {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+}
