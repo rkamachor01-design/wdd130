@@ -6,15 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact Raging Waters Rafting Co. for river trip reservations, general inquiries, website feedback, location map, and team details.">
     <meta name="author" content="Raymond Kwame Amachor">
-    <title>Contact Us | Raging Waters Rafting Co.</title>
-    <!-- Link to your main rafting stylesheet -->
     <link rel="stylesheet" href="styles/rafting.css">
+    <title>Contact Us | Raging Waters Rafting Co.</title>
 </head>
 
 <body>
     <header>
-        <img src="images/raftlogo.png" alt="Whitewater Rafting Company Logo">
-        <nav>
+        <img src="images/raftlogo.png" alt="Raging Waters Rafting Co. Logo">
+        <nav aria-label="Primary navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="trips.html">Trips</a>
@@ -37,19 +36,18 @@
 
         <section class="contact-layout">
             <div class="map-container">
-                <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12600!2d-113.0!3d37.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000" title="Map showing Raging Waters Rafting Co. location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
-                </iframe>
+                <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12600!2d-113.0!3d37.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000" title="Map showing Raging Waters Rafting Co. location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
             </div>
 
             <form action="#" method="post" class="contact-form">
                 <div class="form-group">
                     <label for="fullname">Name</label>
-                    <input type="text" id="fullname" name="fullname" placeholder="Placeholder" required>
+                    <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required>
                 </div>
 
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
                 </div>
 
                 <fieldset class="purpose-fieldset">
@@ -70,7 +68,7 @@
 
                 <div class="form-group form-group-stacked">
                     <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your preferred trip dates, group size, or question..." required></textarea>
                 </div>
 
                 <div class="checkbox-item">
@@ -86,15 +84,15 @@
             <h2>We Are Here to Serve You</h2>
             <div class="employee-row">
                 <figure>
-                    <img src="images/kwame_boateng.jpg" alt="Portrait of Kwame Boateng, Head River Guide">
+                    <img src="images/Kwame_Boateng.jpg" alt="Portrait of Kwame Boateng, Head River Guide">
                     <figcaption>Kwame Boateng — Head River Guide</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/elena_rostova.jpg" alt="Portrait of Elena Rostova, Trip Operations Manager">
+                    <img src="images/Elena_Rostova.jpg" alt="Portrait of Elena Rostova, Trip Operations Manager">
                     <figcaption>Elena Rostova — Trip Operations Manager</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/caleb_mensah.jpg" alt="Portrait of Caleb Mensah, Guest & Booking Specialist">
+                    <img src="images/Caleb_Mensah.jpg" alt="Portrait of Caleb Mensah, Guest & Booking Specialist">
                     <figcaption>Caleb Mensah — Guest &amp; Booking Specialist</figcaption>
                 </figure>
             </div>
@@ -103,10 +101,10 @@
 
     <footer>
         <p>&copy; 2026 Raging Waters Rafting Co. | Raymond Kwame Amachor</p>
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media">
             <a href="https://facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook"></a>
-            <a href="https://twitter.com" target="_blank"><img src="images/twitter.png" alt="X(formerly Twitter)"></a>
-            <a href="https://instagram.com" target="_blank"><img src="images/instagram.jpg" alt="Instagram"></a>
+            <a href="https://twitter.com" target="_blank"><img src="images/twitter.png" alt="X (formerly Twitter)"></a>
+            <a href="https://instagram.com" target="_blank"><img src="images/instagram.svg" alt="Instagram"></a>
         </nav>
     </footer>
 </body>
